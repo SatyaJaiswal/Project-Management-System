@@ -92,4 +92,4 @@ npm run build – Build the project for production
 
 npm test – Run frontend tests
 ```bash
-git clone git@github.com:SatyaJaiswal/Project-Management-System.git
+git clone github.com:SatyaJaiswal/Project-Management-System.git
